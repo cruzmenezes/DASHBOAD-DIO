@@ -1,0 +1,40 @@
+# RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+
+**Data:** 15/10/2024  
+**Empresa:** Abstergo Industries  
+**Responsável:** Edsaon victor da cruz menezes - Desenvolvedor backend
+
+## Introdução
+Este relatório apresenta o processo de implementação de ferramentas na empresa **Abstergo Industries**, realizado por **João Silva**. O objetivo do projeto foi elencar 3 serviços AWS **FREE TIER** ou **baixo custo**, com a finalidade de realizar **diminuição de custos imediatos** em infraestrutura tradicional.
+
+## Descrição do Projeto
+
+**Etapa 1:**  
+- **Amazon EC2 t4g.micro (Graviton2)**  
+- **Foco:** Substituição de servidores on-premise  
+- **Caso de uso:** Migração de 5 VMs Windows/Linux para instâncias **t4g.micro** (ARM64) com **60% menos custo** que x86. Free Tier: 750h/mês. **Economia estimada: R$ 2.500/mês**.
+
+**Etapa 2:**  
+- **Amazon S3 Intelligent-Tiering**  
+- **Foco:** Otimização de armazenamento  
+- **Caso de uso:** Transferência de 10TB de arquivos infrequentes do S3 Standard para Intelligent-Tiering. **Economia automática de 40-68%** em storage frio. **Custo: R$ 0,023/GB/mês** vs R$ 0,041/GB tradicional. **Economia: R$ 1.800/mês**.
+
+**Etapa 3:**  
+- **AWS Lambda + API Gateway**  
+- **Foco:** Substituição de APIs monolíticas  
+- **Caso de uso:** Migração de 3 APIs REST para serverless. **1 milhão de requests GRÁTIS/mês**. Escala automática sem provisionamento. **Economia: R$ 3.200/mês** (vs EC2 sempre ligado).
+
+## Conclusão
+A implementação das ferramentas na empresa **Abstergo Industries** tem como esperado **redução de R$ 7.500/mês em custos de infraestrutura** (75% de economia), aumento de 300% na escalabilidade e **zero tempo de inatividade**. Recomenda-se a continuidade da utilização das ferramentas implementadas e monitoramento via **AWS Cost Explorer** para otimizações contínuas.
+
+## Anexos
+1. [Relatório AWS Cost Explorer - Antes/Depois](cost-report.pdf)  
+2. [Arquitetura Serverless Diagramas](architecture-diagrams.drawio)  
+3. [Planilha de Cálculo de Economia](economia-aws.xlsx)  
+4. [Billing Alerts Configurados](billing-alerts.png)
+
+**Assinatura do Responsável pelo Projeto:**
+
+**Edson victor**  
+Arquiteto de Soluções AWS  
+cruz.menezes@outlook.com | (11) 96182-1385
